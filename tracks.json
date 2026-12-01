@@ -7,6 +7,13 @@
     "layout": "images/layouts/mario-bros-circuit.jpg"
   },
   {
+    "id": "mario-bros-circuit-2",
+    "name": "Mario Bros. Circuit 2",
+    "game": "",
+    "icon": "images/icons/mario-bros-circuit-2.png",
+    "layout": "images/layouts/mario-bros-circuit-2.jpg"
+  },
+  {
     "id": "crown-city",
     "name": "Crown City",
     "game": "",
@@ -35,11 +42,25 @@
     "layout": "images/layouts/desert-hills.jpg"
   },
   {
+    "id": "desert-hills-2",
+    "name": "Desert Hills 2",
+    "game": "DS",
+    "icon": "images/icons/desert-hills-2.png",
+    "layout": "images/layouts/desert-hills-2.jpg"
+  },
+  {
     "id": "shy-guy-bazaar",
     "name": "Shy Guy Bazaar",
     "game": "3DS",
     "icon": "images/icons/shy-guy-bazaar.png",
     "layout": "images/layouts/shy-guy-bazaar.jpg"
+  },
+  {
+    "id": "shy-guy-bazaar-2",
+    "name": "Shy Guy Bazaar 2",
+    "game": "3DS",
+    "icon": "images/icons/shy-guy-bazaar-2.png",
+    "layout": "images/layouts/shy-guy-bazaar-2.jpg"
   },
   {
     "id": "wario-stadium",
@@ -49,6 +70,13 @@
     "layout": "images/layouts/wario-stadium.jpg"
   },
   {
+    "id": "wario-stadium-2",
+    "name": "Wario Stadium 2",
+    "game": "N64",
+    "icon": "images/icons/wario-stadium-2.png",
+    "layout": "images/layouts/wario-stadium-2.jpg"
+  },
+  {
     "id": "airship-fortress",
     "name": "Airship Fortress",
     "game": "DS",
@@ -56,11 +84,25 @@
     "layout": "images/layouts/airship-fortress.jpg"
   },
   {
+    "id": "airship-fortress-2",
+    "name": "Airship Fortress 2",
+    "game": "DS",
+    "icon": "images/icons/airship-fortress-2.png",
+    "layout": "images/layouts/airship-fortress-2.jpg"
+  },
+  {
     "id": "dk-pass",
     "name": "DK Pass",
     "game": "DS",
     "icon": "images/icons/dk-pass.png",
     "layout": "images/layouts/dk-pass.jpg"
+  },
+  {
+    "id": "dk-pass-2",
+    "name": "DK Pass 2",
+    "game": "DS",
+    "icon": "images/icons/dk-pass-2.png",
+    "layout": "images/layouts/dk-pass-2.jpg"
   },
   {
     "id": "starview-peak",
@@ -91,6 +133,13 @@
     "layout": "images/layouts/koopa-troopa-beach.jpg"
   },
   {
+    "id": "koopa-troopa-beach-2",
+    "name": "Koopa Troopa Beach 2",
+    "game": "SNES",
+    "icon": "images/icons/koopa-troopa-beach-2.png",
+    "layout": "images/layouts/koopa-troopa-beach-2.jpg"
+  },
+  {
     "id": "faraway-oasis",
     "name": "Faraway Oasis",
     "game": "",
@@ -117,6 +166,13 @@
     "game": "",
     "icon": "images/icons/salty-salty-speedway.png",
     "layout": "images/layouts/salty-salty-speedway.jpg"
+  },
+  {
+    "id": "salty-salty-speedway-2",
+    "name": "Salty Salty Speedway 2",
+    "game": "",
+    "icon": "images/icons/salty-salty-speedway-2.png",
+    "layout": "images/layouts/salty-salty-speedway-2.jpg"
   },
   {
     "id": "dino-dino-jungle",
@@ -200,83 +256,4 @@
     "name": "Mario Circuit",
     "game": "SNES",
     "icon": "images/icons/mario-circuit.png",
-    "layout": "images/layouts/mario-circuit.jpg"
-  },
-  {
-    "id": "rainbow-road",
-    "name": "Rainbow Road",
-    "game": "",
-    "icon": "images/icons/rainbow-road.png",
-    "layout": "images/layouts/rainbow-road.jpg"
-  },
-  {
-    "id": "snes-ghost-valley-1",
-    "name": "SNES Ghost Valley 1",
-    "game": "SNES",
-    "icon": "images/icons/snes-ghost-valley-1.png",
-    "layout": "images/layouts/snes-ghost-valley-1.jpg"
-  },
-  {
-    "id": "snes-ghost-valley-2",
-    "name": "SNES Ghost Valley 2",
-    "game": "SNES",
-    "icon": "images/icons/snes-ghost-valley-2.png",
-    "layout": "images/layouts/snes-ghost-valley-2.jpg"
-  },
-  {
-    "id": "snes-ghost-valley-3",
-    "name": "SNES Ghost Valley 3",
-    "game": "SNES",
-    "icon": "images/icons/snes-ghost-valley-3.png",
-    "layout": "images/layouts/snes-ghost-valley-3.jpg"
-  },
-  {
-    "id": "snes-choco-island-1",
-    "name": "SNES Choco Island 1",
-    "game": "SNES",
-    "icon": "images/icons/snes-choco-island-1.png",
-    "layout": "images/layouts/snes-choco-island-1.jpg"
-  },
-  {
-    "id": "snes-choco-island-2",
-    "name": "SNES Choco Island 2",
-    "game": "SNES",
-    "icon": "images/icons/snes-choco-island-2.png",
-    "layout": "images/layouts/snes-choco-island-2.jpg"
-  },
-  {
-    "id": "snes-vanilla-lake-1",
-    "name": "SNES Vanilla Lake 1",
-    "game": "SNES",
-    "icon": "images/icons/snes-vanilla-lake-1.png",
-    "layout": "images/layouts/snes-vanilla-lake-1.jpg"
-  },
-  {
-    "id": "snes-mario-circuit-1",
-    "name": "SNES Mario Circuit 1",
-    "game": "SNES",
-    "icon": "images/icons/snes-mario-circuit-1.png",
-    "layout": "images/layouts/snes-mario-circuit-1.jpg"
-  },
-  {
-    "id": "snes-mario-circuit-2",
-    "name": "SNES Mario Circuit 2",
-    "game": "SNES",
-    "icon": "images/icons/snes-mario-circuit-2.png",
-    "layout": "images/layouts/snes-mario-circuit-2.jpg"
-  },
-  {
-    "id": "snes-mario-circuit-3",
-    "name": "SNES Mario Circuit 3",
-    "game": "SNES",
-    "icon": "images/icons/snes-mario-circuit-3.png",
-    "layout": "images/layouts/snes-mario-circuit-3.jpg"
-  },
-  {
-    "id": "snes-koopa-beach-1",
-    "name": "SNES Koopa Beach 1",
-    "game": "SNES",
-    "icon": "images/icons/snes-koopa-beach-1.png",
-    "layout": "images/layouts/snes-koopa-beach-1.jpg"
-  }
-]
+    "layout":
